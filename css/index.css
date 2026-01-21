@@ -1,0 +1,97 @@
+.jersey-25-regular {
+  font-family: "Jersey 25", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.dm-serif-text-regular {
+  font-family: "DM Serif Text", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.dm-serif-text-regular-italic {
+  font-family: "DM Serif Text", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+body {
+  background-color: purple;
+  font-family: "Jersey 25", sans-serif;
+  font-size: 22px;
+}
+
+h1 {
+  color: yellow;
+  font-family: "DM Serif Text", serif;
+  font-size: 70px;
+  text-align: center;
+  position: relative;
+  left: 35%;
+  width: 700px;
+  height: 90px;
+  border-bottom: 5px solid lightblue;
+  padding-bottom: 0px;
+  transform: skew(-5deg);
+}
+
+.imgprofile {
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  position: relative;
+  left: 42%;
+
+  object-fit: cover;
+  object-position: 75% center;
+}
+
+#About {
+  width: 800px;
+  position: relative;
+  top: -300px;
+  left: 150px;
+  text-align: center;
+}
+
+#Experiences {
+  position: relative;
+  left: 1750px;
+  bottom: 550px;
+}
+
+#Connect {
+  position: relative;
+  left: 1150px;
+  bottom: 500px;
+}
+
+.headings {
+  color: lightblue;
+  font-size: 50px;
+  height: 30px;
+  margin: 0px;
+  padding: 0px;
+}
+
+p {
+  color: yellow;
+  font-size: 30px;
+  text-align: left;
+}
+
+.explist {
+  transform: translateX(-100px);
+  padding: 0.2%;
+}
+
+li {
+  color: yellow;
+  font-size: 25px;
+}
+
+a {
+  color: blue;
+  background-color: darkgray;
+}
