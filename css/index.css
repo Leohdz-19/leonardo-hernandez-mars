@@ -47,6 +47,17 @@ h1 {
   object-position: 75% center;
 }
 
+.menu {
+  display: flex;
+  position: fixed;
+  top: 5%;
+  left: 5%;
+}
+
+.nav {
+  
+}
+
 #About {
   width: 800px;
   position: relative;
@@ -82,12 +93,12 @@ p {
 }
 
 .explist {
+  color: yellow;
   transform: translateX(-100px);
   padding: 0.2%;
 }
 
 li {
-  color: yellow;
   font-size: 25px;
   padding: 0.2%;
   transform: translateX(-50px);
