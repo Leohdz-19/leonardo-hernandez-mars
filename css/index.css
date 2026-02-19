@@ -141,6 +141,20 @@ p {
   color: darkblue;
 }
 
+#skills ul {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  max-width: 800px;
+}
+
+#skills li {
+  color: yellow;
+  font-size: 32px;
+  text-align: center;
+  margin: 0px 20px;
+}
+
 /* tablet size */
 @media (max-width: 1024px) {
   h1 {
@@ -175,6 +189,18 @@ p {
 
   .column-exp {
     max-width: 768px;
+  }
+
+  #skills ul {
+    justify-content: center;
+    margin: 0 auto;
+    padding: 0;
+  }
+
+  #skills li {
+    font-size: 30px;
+    width: 50%;
+    margin: 10px 0;
   }
 }
 
@@ -227,5 +253,10 @@ p {
   .links-container {
     display: flex;
     justify-content: center;
+  }
+
+  #skills li {
+    font-size: 26px;
+    width: 100%;
   }
 }
