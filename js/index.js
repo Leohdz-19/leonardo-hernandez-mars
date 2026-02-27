@@ -61,6 +61,23 @@ messageForm.addEventListener("submit", (event) => {
   messageForm.reset();
 });
 
+fetch("https://api.github.com/users/Leohdz-19/repos")
+  .then((response) => response.json())
+  .then((repositories) => {
+    console.log(repositories);
+
+    const projectSection = document.getElementById("projects");
+
+    const projectList = projectSection.querySelector("ul");
+
+    for (let i = 0; i < repositories.length; i++) {
+      const project = document.createElement("li");
+      project.innerText = repositories[i]["name"];
+      projectList.appendChild(project);
+    }
+  })
+  .catch((err) => console.log("error:", err));
+
 // footer.addEventListener('click', event => {
 //     console.log(event.target.text)
 //   });
